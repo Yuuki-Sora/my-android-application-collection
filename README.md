@@ -67,6 +67,16 @@ The encrypted images, if sent through some media, should be in their original qu
 
 ![Shitpost Generator - Screenshot](./Screenshots/Shitpost_Generator.jpg)
 
+## 焼きとり
+
+A funny roasted bird that does funny things.
+
+一只会做滑稽事的滑稽烤鸟。
+
+こっけいな行動をとってしまう面白い焼きとりです。
+
+![焼きとり - Screenshot](./Screenshots/焼きとり.jpg)
+
 ---
 
 ## Epilogue / 结语
